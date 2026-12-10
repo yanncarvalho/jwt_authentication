@@ -1,18 +1,36 @@
-# JWT Authentication ##
+# jwt_authentication
 
-An API that provides JWT Authentication
+JWT Authentication API (C#/.NET)
 
-## Built with ##
+## About
 
-- .NET 6.0
-- C# 10.0
-- MySQL 8.0
+C# / .NET project developed by Yann Carvalho.
 
-## How it works ##
+## Technologies
 
-- The user authentication is made by JWT, which is generated when user login or update your information
-- The passwords are stored in a database using Entity Framework and encrypt with Bcrypt.
+- C#
+- .NET / .NET Core
+- Visual Studio / VS Code
 
-## Author ##
+## Installation
 
-- Made by [Yann Carvalho](https://www.linkedin.com/in/yann-carvalho-764abab6/)
+```bash
+git clone https://github.com/yanncarvalho/jwt_authentication.git
+cd jwt_authentication
+dotnet restore
+dotnet build
+```
+
+## Usage
+
+```bash
+dotnet run
+```
+
+## License
+
+Private repository — all rights reserved.
+
+## Author
+
+Yann Gabriel Freire de Carvalho — [ORCID: 0009-0001-0108-8708](https://orcid.org/0009-0001-0108-8708)
